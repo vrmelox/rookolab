@@ -1,0 +1,63 @@
+name: rookolab
+description: "Jupyter notebook reader, editor and executor for Android."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Navigation
+  go_router: ^14.6.2
+
+  # Markdown rendering
+  flutter_markdown: ^0.7.6
+
+  # LaTeX rendering
+  flutter_math_fork: ^0.7.2
+
+  # Code editor
+  flutter_code_editor: ^0.3.2
+
+  # WebView for rich outputs
+  flutter_inappwebview: ^6.1.5
+
+  # Local storage
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  path_provider: ^2.1.5
+
+  # File picking
+  file_picker: ^8.1.7
+
+  # Persistance légère (onboarding, préférences)
+  shared_preferences: ^2.3.5
+
+  # Typography
+  google_fonts: ^6.2.1
+
+  # Syntax highlighting
+  highlight: ^0.7.0
+
+  # Icons
+  cupertino_icons: ^1.0.8
+  material_symbols_icons: ^4.2823.3
+  font_awesome_flutter: ^10.8.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.13
+  riverpod_generator: ^2.6.2
+
+flutter:
+  uses-material-design: true
